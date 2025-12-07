@@ -1,0 +1,16 @@
+[
+  {
+    "severity": "CRITICAL",
+    "type": "IDOR Vulnerability",
+    "description": "Có thể truy cập dữ liệu của user khác thông qua ID enumeration. Đã test được 3 IDs: [1, 2, 3]",
+    "endpoint": "/account/orders/accounts/{id}",
+    "timestamp": "2025-12-07 10:38:48"
+  },
+  {
+    "severity": "CRITICAL",
+    "type": "Sensitive Data Exposure",
+    "description": "File nhạy cảm có thể truy cập công khai",
+    "endpoint": "https://shopty.vn/admin",
+    "timestamp": "2025-12-07 10:38:58"
+  }
+]
